@@ -2,6 +2,25 @@
 
 All notable user-facing changes to Mizuki will be documented in this file.
 
+## v2026.11.17 (2026-11-29) - Stable
+
+Released: 2026-11-29 | Build: 26112916
+
+### Added
+- **Redesigned Settings Experience:** Rebuilt Settings with a responsive two-pane sidebar layout on desktop and a clean drill-down category list on mobile, organized into Personal (Account & Sync, Appearance, Playback) and System (Storage & Downloads, Network, App & Updates, About) groups with live summaries.
+- **Instant Settings Search:** Added cross-category search inside Settings to jump straight to any preference, automatically expanding Advanced Network Options when searching for connection limits or Usenet (NNTP) settings.
+- **Network Unsaved Changes Bar:** Editing speed limits, custom encrypted DNS URLs, or advanced network fields now displays a dedicated Save / Cancel bar so changes are never applied accidentally and unsaved drafts stay intact while toggling switches.
+
+### Changed & Improved
+- **Clearer Everyday Labels Across Settings & Extensions:** Replaced technical wording with plain-English labels across Settings, Extensions, and PRO licensing, tightened mobile segmented controls so all DNS provider names stay readable without clipping, and refined accent button contrast across all four built-in themes (Blackout, Whiteout, Catppuccin, and Dracula).
+- **Progressive Advanced Network Options:** Connection limits, live tracker peer refresh, and optional Usenet (NNTP) server settings now stay neatly tucked inside an expandable Advanced Network Options panel until needed.
+- **Platform-Aware Settings:** Desktop-only controls (such as Minimize to System Tray and Open Logs Folder) now appear only on desktop platforms, keeping mobile Settings streamlined.
+
+### Fixed
+- **Android Back Button Navigation in Settings:** Fixed an issue where pressing the Android hardware Back button inside a Settings sub-page exited the app instead of returning to the Settings category list.
+- **Tonal Button & Accent Styling:** Fixed theme accent container colors across all four built-in palettes so tonal buttons and badges render with crisp contrast.
+- **Settings Resize & Input Validation:** Fixed resizing between desktop and mobile layouts hiding active search results, ensured numeric network inputs accept digits only, and preserved unsaved edits if saving fails.
+
 ## v2026.11.16 (2026-11-28) - Stable
 
 Released: 2026-11-28 | Build: 26112808
