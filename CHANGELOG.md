@@ -2,6 +2,27 @@
 
 All notable user-facing changes to Mizuki will be documented in this file.
 
+## v2026.12.0 (2026-12-05) - Stable
+
+Released: 2026-12-05 | Build: 26120519
+
+### Added
+- **Shizuku Coins & Daily Check-In:** Sign in with AniList to earn Shizuku coins (💧) through a 7-day check-in cycle worth up to 160 💧 per week, with a Weekly Devotee badge for completing the full week. Missed a day? A once-a-month Streak Freeze keeps your streak alive.
+- **Shizuku Quick Panel:** A new coin pill on Discover, in the navigation bar, and in Settings shows your balance and streak at a glance, with a reminder dot when today's check-in is still waiting. Tap it to check in, protect your streak, and browse your recent coin history.
+- **Mizuki Store:** The PRO page is now the Mizuki Store, organized into Passes, Themes & Finishes, and Perks tabs. Buy subscription passes with QRIS as before, or redeem Shizuku coins for Watch Together host tickets and temporary Bronze, Silver, or Gold trial passes.
+- **Four New Unlockable Themes:** Nord, Tokyo Dusk, Sakura Night, and OLED Monochrome join the four free built-in themes. Unlock each one once with Shizuku coins and it applies instantly.
+- **Seekbar Finishes:** Personalize the video player progress bar with Aurora, Sakura, and Amber gradient finishes, or keep the default finish that matches your theme accent.
+- **Watch Together Host Tickets:** Free-tier users can now host a Watch Together room by redeeming a single-use host ticket. Joining a friend's room remains free for everyone.
+
+### Changed & Improved
+- **Locked Theme Shortcuts in Settings:** Locked themes and seekbar finishes in Settings now show a lock badge with their coin price, and tapping one opens the matching section of the Mizuki Store.
+- **Coin Trials Work Alongside Paid Passes:** Buying a paid pass while a higher-tier coin trial is active keeps your trial running and starts the paid pass right after it ends, so no days are lost.
+- **Quicker Pass Activation After Payment:** After paying with QRIS, Mizuki now checks your order status directly so your pass turns on as soon as the payment clears.
+
+### Fixed
+- **Account Switching:** Signing out of AniList or switching accounts now fully clears your coin session and resets locked themes and finishes to the defaults, so one account's rewards never carry over to another.
+- **Stuck Check-In Buttons:** Fixed check-in and redeem buttons occasionally staying in a loading state after signing out or when a newer action replaced an earlier one.
+
 ## v2026.11.17 (2026-11-29) - Stable
 
 Released: 2026-11-29 | Build: 26112916
