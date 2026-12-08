@@ -2,6 +2,43 @@
 
 All notable user-facing changes to Mizuki will be documented in this file.
 
+## v2026.12.1 (2026-12-08) - Stable
+
+Released: 2026-12-08 | Build: 26120813
+
+### Added
+- **New Player Design:** A new top bar, and one settings panel for subtitles, audio, speed and picture. Right-click opens that panel.
+- **Episodes Panel:** Switch episodes, or play one from a sequel or related show, without leaving the player.
+- **Autoplay Next Episode:** The next episode now starts after a 10-second countdown. Autoplay is on by default, and you can turn it off in the player settings.
+- **85-Second Jump Button:** A button in the player, also on the S key, moves 85 seconds ahead. It is a fixed jump and does not detect where an opening starts or ends.
+- **Subtitle Controls:** Paste the path or link of a subtitle file to add it, adjust the delay, and change the size of plain-text subtitles.
+- **Screen Lock on Phones:** Lock the player to stop accidental taps.
+- **More on Show Pages:** Tags, a next-season banner, and new Relations, Recommendations and Threads tabs. With AniList signed in, you can also mark favourites.
+- **Progress and Score:** Set your episode progress and score from a show page, with a new Paused status. Changes sync to AniList when you are signed in.
+- **New Search Filters:** Exclude genres, filter by tags, pick several years or formats, and reopen recent searches. A cleared search can be undone.
+- **Daily Check-In Reminder:** If you are signed in and have not checked in yet, a window now offers it once a day.
+- **Site Verification Cookies:** Under Settings > Network, see which sites you have verified in the browser, remove one, or clear them all.
+
+### Changed & Improved
+- **Keyboard Shortcuts:** J and L now jump 10 seconds, E opens episodes, N plays the next one, C turns subtitles on or off, and comma and period change speed. The O, [ and ] shortcuts are gone.
+- **Magnet Button:** The player controls no longer have it. Open magnet links from the Torrents screen.
+- **Chapters (PRO):** Chapters on the progress bar now show their names, and you can jump to one from the settings panel.
+- **Double-Tap on Phones:** Repeated taps now add up.
+- **Show Pages Stay in Place:** They open inside the current section with the menu still visible. Your open pages and last search come back after restarting Mizuki.
+- **Shorter Episode Lists:** Long series are split into pages of 16, opening on your next episode, with a box to jump to any episode.
+- **One Place for Coins:** A Store entry in the menu replaces the coin button and its quick panel, and keeps your check-in history.
+- **Stream Stats:** Connection and video details now sit in a smaller card. The H key still shows or hides it.
+
+### Fixed
+- **Browser Verification:** The verification window now opens the page that actually asked for it, and finishes on pages that only return data.
+- **Clear Site Cookies:** Clearing cookies for one extension no longer removes cookies for every other site.
+- **Rewatching:** A finished episode now starts from the beginning instead of the very end.
+- **Skip Opening (PRO):** The button no longer appears during an intro before the opening, and comes back if you rewind into the opening.
+- **Sequel Episode Names:** Later seasons no longer show the first season's episode names and pictures in the player.
+- **Notification Prompt:** Declining notifications on Android no longer brings the request back at every episode.
+- **Playback Errors:** Error messages no longer display long stream addresses.
+- **Readable Notices:** Buttons inside pop-up notices are now readable in every theme.
+
 ## v2026.12.0 (2026-12-05) - Stable
 
 Released: 2026-12-05 | Build: 26120519
