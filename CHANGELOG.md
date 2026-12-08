@@ -2,6 +2,13 @@
 
 All notable user-facing changes to Mizuki will be documented in this file.
 
+## v2026.12.2 (2026-12-08) - Stable
+
+Released: 2026-12-08 | Build: 26120815
+
+### Fixed
+- **Theme Colors in the Player:** The player now uses your theme's accent color for its buttons, switches and default progress bar, instead of staying blue. Whiteout keeps a bright blue so controls stay readable over video.
+
 ## v2026.12.1 (2026-12-08) - Stable
 
 Released: 2026-12-08 | Build: 26120813
