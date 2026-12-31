@@ -2,6 +2,40 @@
 
 All notable user-facing changes to Mizuki will be documented in this file.
 
+## v2026.12.3 (2026-12-31) - Stable
+
+Released: 2026-12-31 | Build: 26123115
+
+### Added
+- **Comments on Every Show:** A new Comments tab on show pages lets you talk about the whole show or a single episode. Each episode shows how many comments it has, and you can sort by Top or New. Anyone can read. Posting and voting need an AniList sign-in.
+- **Replies, Votes and Spoiler Tags:** Reply to others, vote comments up, and edit or delete your own. Comments marked as spoilers stay covered until you tap them.
+- **Comments in the Player:** Open the episode's comments beside the video with the new button or Shift+D. Attach the current time to your comment, and tap a time in any comment to jump to that moment.
+- **Danmaku:** Short messages from other viewers float over the video at the moment they were written. Turn them on or off with the player button or the D key.
+- **Send Your Own Danmaku:** Write one from the player without stopping the video, or send your comment as danmaku at the same time. Sending needs an AniList sign-in. A pack in the Store adds text colors and fixed positions at the top or bottom.
+- **Danmaku Settings:** Choose the size, opacity and amount in the player settings. Spoiler danmaku stay covered until you tap them, and you can turn that off.
+- **Anonymous Comments:** Choose for each comment or reply whether your name is shown. A comment posted anonymously stays anonymous, even after you edit it.
+- **Member Profiles:** Tap a name in the comments to see that member's bio, badges, comments and anime list. On your own profile you can write a bio and choose to keep the page private.
+- **Report a Comment:** Report spam, harassment or untagged spoilers, and a moderator will take a look. Your report is anonymous.
+- **Theme Studio:** Build your own theme and see every change live. Start from one of four ready-made designs, then set the colors, font, text size, corners and borders. Trying it is free. Open it from the Store or from Settings > Appearance.
+- **Glass, Gradients and Wallpapers:** Theme Studio can also add gradients, see-through and blurred surfaces, a floating sidebar, glow, and your own progress bar colors. Use a built-in pattern as the background or a picture of your own, which never leaves your device.
+- **Readable Themes:** Theme Studio warns you when text is hard to read against your colors, and can fix it with one tap.
+- **Save and Share Themes:** The basic add-on keeps one saved theme. The presets add-on adds nine more, and lets you copy or import a theme as text to share it with a friend.
+- **Theme Studio Add-Ons:** Saving a theme needs the add-ons it uses. Unlock them one at a time, or get all four together for 33% less. Most accept Shizuku coins or QRIS. Your own wallpaper and the full bundle are QRIS only.
+- **Cosmetics:** A new Store tab with avatar frames, name colors, name tags and comment card styles. Try everything on in a live preview first. Most cost Shizuku coins, and the collector items are paid with QRIS.
+- **Pass Crests:** Bronze, Silver and Gold passes now include a matching avatar frame and name tag while the pass is active.
+- **Cosmetics in Watch Together:** Your avatar frame and name color also show in the room chat when you are signed in.
+
+### Changed & Improved
+- **Store Tabs:** Themes & Finishes is now called Themes & Studio, and sits next to the new Cosmetics tab.
+- **Checkout in English:** The QRIS checkout and the passes page are now fully in English.
+- **Clearer Payment Messages:** If an order or a license sync fails, you now see a plain explanation instead of a technical error.
+
+### Fixed
+- **Watch Together Chat:** Your own messages no longer appear twice.
+- **First-Time Setup:** Messages at the bottom of the screen no longer cover the buttons.
+- **Error Messages in the Player:** They no longer cover the controls. Videos that play fine no longer show "Could not open codec." or stop because of it.
+- **Messages in the Player:** Notices such as "Screenshot saved" no longer cover the player controls.
+
 ## v2026.12.2 (2026-12-08) - Stable
 
 Released: 2026-12-08 | Build: 26120815
