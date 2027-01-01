@@ -2,6 +2,27 @@
 
 All notable user-facing changes to Mizuki will be documented in this file.
 
+## v2027.01.2 (2027-01-01) - Stable
+
+Released: 2027-01-01 | Build: 27010120
+
+### Added
+- **Next Episode Popup:** The next episode no longer starts without asking. At the end of an episode, a popup shows what comes next and waits for you. The Next button and the N key pause the video and open the same popup, where you can play the next episode or keep watching.
+- **Source and Subtitles Before You Play:** The popup shows which source the next episode would use and whether it lists subtitles in your language. Choose Change source to pick another one.
+- **Missing Subtitles Notice:** If a video turns out not to have subtitles in your language, the player tells you and offers to change the source.
+- **After the Last Episode:** The player now offers the sequel, if there is one, or the way back to the details page.
+
+### Changed & Improved
+- **Autoplay Is Now Off by Default:** This also applies if you had it on before. Turn on Autoplay next episode in the player settings to have the next episode start after a 10-second countdown that you can cancel.
+- **Better Source Choice:** When the next episode starts, a source that lists subtitles in your language is now preferred.
+- **Remembered Subtitles:** An episode you played before starts with the subtitles that came with its source, also from Continue Watching.
+
+### Fixed
+- **Resuming on Android:** A video could say "Resumed from" and still play from the beginning, which also lost your saved place. It now continues from where you stopped.
+- **Watch Together Guests:** When the host moves on to another episode, your title, comments, danmaku and saved place now move with it.
+- **Verification Requests:** Mizuki no longer asks you to verify a source when its website has nothing to verify.
+- **Updates:** App & Updates keeps offering an update until it is installed. Before, it could say "Up to Date" after you cancelled the installation.
+
 ## v2027.01.1 (2027-01-01) - Stable
 
 Released: 2027-01-01 | Build: 27010113
