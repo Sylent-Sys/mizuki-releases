@@ -2,6 +2,20 @@
 
 All notable user-facing changes to Mizuki will be documented in this file.
 
+## v2027.01.1 (2027-01-01) - Stable
+
+Released: 2027-01-01 | Build: 27010113
+
+### Added
+- **Report a Danmaku:** The Comments panel in the player has a new Danmaku tab. It lists the last 50 danmaku that passed over the video, each with a flag button to report it. On desktop, you can also right-click a danmaku on the video. A danmaku you report disappears from your screen and goes to a moderator.
+- **Spoiler Replies:** You can now mark a reply as a spoiler, as you already could with a comment. It stays covered until someone chooses to reveal it.
+
+### Fixed
+- **Writing Comments on Phones:** When you hold the phone upright, the Spoiler and Anonymous choices and the buttons now stay above the on-screen keyboard while you write a comment, a reply or an edit.
+- **Player Panels on Phones:** The tabs and the close button of a panel stay on the screen while the keyboard is open.
+- **Replying to a Comment:** After you send a reply, the page stays with it. Before, the cursor went back to the comment box and the page could scroll away.
+- **Editing a Comment:** Choosing Edit now puts the cursor in your text right away.
+
 ## v2027.01.0 (2027-01-01) - Stable
 
 Released: 2027-01-01 | Build: 27010100
